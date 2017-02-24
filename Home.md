@@ -1,4 +1,4 @@
-## Welcome to the Mapapp Wiki
+## Welcome to the Mapappi Wiki
 ### The planning schedule
 | Week  | Objective  | Plan(h)  | Actual(h)  | Who  |
 |---|---|:---:|:---:|---|
